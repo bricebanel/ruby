@@ -1,9 +1,6 @@
 module ForestAdminRails
   class CreateAgent
     def self.setup!
-      # Skip Forest Admin setup during asset precompilation
-      return if defined?(Rake) && Rake.application.top_level_tasks.any? { |task| task.include?('assets:precompile') }
-
       database_configuration = Rails.configuration.database_configuration
       datasource = ForestAdminDatasourceActiveRecord::Datasource.new(database_configuration[Rails.env])
 
