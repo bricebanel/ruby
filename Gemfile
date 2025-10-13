@@ -65,9 +65,8 @@ group :test do
   gem "selenium-webdriver"
 end
 
-# Temporarily commented out for initial Heroku deployment
-# gem "forest_admin_rails"
-# gem "forest_admin_agent"
-# gem "forest_admin_datasource_toolkit"
-# gem "forest_admin_datasource_active_record"
-# gem "forest_admin_datasource_customizer"
+gem "forest_admin_rails"
+gem "forest_admin_agent"
+gem "forest_admin_datasource_toolkit"
+gem "forest_admin_datasource_active_record"
+gem "forest_admin_datasource_customizer"
