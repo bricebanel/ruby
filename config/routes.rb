@@ -1,5 +1,8 @@
 Rails.application.routes.draw do
-  mount ForestAdminRails::Engine => "#{ForestAdminRails.config[:prefix]}"
+  # Only mount Forest Admin when not precompiling assets
+  unless ENV['PRECOMPILING_ASSETS'] == 'true'
+    mount ForestAdminRails::Engine => "#{ForestAdminRails.config[:prefix]}"
+  end
   # Define your application routes per the DSL in https://guides.rubyonrails.org/routing.html
 
   # Reveal health status on /up that returns 200 if the app boots with no exceptions, otherwise 500.
