@@ -1,4 +1,4 @@
 ForestAdminRails.configure do |config|
-  config.auth_secret = ENV['FOREST_AUTH_SECRET'] || '9e4cca1d46e9e4681b77f22c0f52d375725b3863'
-  config.env_secret = ENV['FOREST_ENV_SECRET'] || '4b083869ed315b1a66e417896598f8ee26c18f0d6f8b59ece23b67fc57eec824'
+  config.auth_secret = 'b071828d350667e6980af763b5d83a22cc8e6b956cd4b5f5'
+  config.env_secret = '66edf920f142209a4bf9fdce121b3f02035ed16bbf567f04cf687b8a3d55b5b4'
 end
