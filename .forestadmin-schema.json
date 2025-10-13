@@ -1,7 +1,7 @@
 {
   "meta": {
     "liana": "agent-ruby",
-    "liana_version": "1.8.0",
+    "liana_version": "1.8.1",
     "stack": {
       "engine": "ruby",
       "engine_version": "3.2.2"
