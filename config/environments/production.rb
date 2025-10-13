@@ -10,7 +10,7 @@ Rails.application.configure do
   config.eager_load = true
 
   # Full error reports are disabled (enabled for debugging).
-  config.consider_all_requests_local = ENV['DEBUG_MODE'] == 'true'
+  config.consider_all_requests_local = 'true'
 
   # Turn on fragment caching in view templates.
   config.action_controller.perform_caching = true
