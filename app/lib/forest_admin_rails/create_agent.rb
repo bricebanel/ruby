@@ -8,8 +8,12 @@ module ForestAdminRails
       customize
       @create_agent.build
     rescue => e
-      # Log error but don't fail the initialization
-      Rails.logger.error("Forest Admin initialization failed: #{e.message}")
+      # Log error with full backtrace
+      Rails.logger.error("Forest Admin initialization failed: #{e.class} - #{e.message}")
+      Rails.logger.error(e.backtrace.join("\n"))
+
+      # Re-raise in development/debug mode to see the actual error
+      raise e if Rails.env.development? || ENV['DEBUG_MODE'] == 'true'
       nil
     end
 
