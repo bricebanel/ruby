@@ -166,7 +166,7 @@ GEM
       activerecord (>= 6.1)
       activesupport (>= 6.1)
       zeitwerk (~> 2.3)
-    forest_admin_datasource_customizer (1.8.1)
+    forest_admin_datasource_customizer (1.8.3)
       activesupport (>= 6.1)
       marcel (~> 1.0, >= 1.0.4)
       zeitwerk (~> 2.3)
