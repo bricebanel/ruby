@@ -162,7 +162,7 @@ GEM
       rack-cors (~> 2.0)
       rake (~> 13.0)
       zeitwerk (~> 2.3)
-    forest_admin_datasource_active_record (1.8.1)
+    forest_admin_datasource_active_record (1.8.3)
       activerecord (>= 6.1)
       activesupport (>= 6.1)
       zeitwerk (~> 2.3)
