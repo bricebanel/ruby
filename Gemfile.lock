@@ -147,7 +147,7 @@ GEM
       ffi (>= 1.15.5)
       rake
     filecache (1.0.3)
-    forest_admin_agent (1.8.1)
+    forest_admin_agent (1.9.0)
       activesupport (>= 6.1)
       deepsort (~> 0.4.5)
       dry-container (~> 0.11)
